@@ -1,0 +1,118 @@
+$date
+	Thu Mar  5 01:56:40 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	100ps
+$end
+$scope module mult_tb $end
+$var wire 4 ! sum [3:0] $end
+$var wire 1 " c_out $end
+$var reg 4 # a [3:0] $end
+$var reg 4 $ b [3:0] $end
+$var reg 1 % c_in $end
+$scope module dut $end
+$var wire 4 & A [3:0] $end
+$var wire 4 ' B [3:0] $end
+$var wire 1 % C_IN $end
+$var wire 1 ( c3 $end
+$var wire 1 ) c2 $end
+$var wire 1 * c1 $end
+$var wire 4 + SUM [3:0] $end
+$var wire 1 " C_OUT $end
+$scope module l0 $end
+$var wire 1 , A $end
+$var wire 1 - B $end
+$var wire 1 % C_IN $end
+$var wire 1 * C_OUT $end
+$var wire 1 . SUM $end
+$upscope $end
+$scope module l1 $end
+$var wire 1 / A $end
+$var wire 1 0 B $end
+$var wire 1 * C_IN $end
+$var wire 1 ) C_OUT $end
+$var wire 1 1 SUM $end
+$upscope $end
+$scope module l2 $end
+$var wire 1 2 A $end
+$var wire 1 3 B $end
+$var wire 1 ) C_IN $end
+$var wire 1 ( C_OUT $end
+$var wire 1 4 SUM $end
+$upscope $end
+$scope module l3 $end
+$var wire 1 5 A $end
+$var wire 1 6 B $end
+$var wire 1 ( C_IN $end
+$var wire 1 " C_OUT $end
+$var wire 1 7 SUM $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+17
+06
+15
+14
+13
+02
+11
+10
+0/
+1.
+1-
+0,
+b1111 +
+0*
+0)
+0(
+b111 '
+b1000 &
+0%
+b111 $
+b1000 #
+0"
+b1111 !
+$end
+#100
+1(
+04
+b1011 !
+b1011 +
+17
+12
+05
+b100 #
+b100 &
+#200
+07
+0(
+0.
+b0 !
+b0 +
+01
+1"
+0-
+00
+03
+16
+02
+15
+b1000 $
+b1000 '
+b1000 #
+b1000 &
+#300
+0"
+06
+05
+b0 $
+b0 '
+b0 #
+b0 &
+#400

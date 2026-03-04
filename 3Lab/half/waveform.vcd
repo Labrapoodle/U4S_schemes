@@ -1,0 +1,40 @@
+$date
+	Wed Mar  4 23:07:14 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	100ps
+$end
+$scope module half_tb $end
+$var wire 1 ! SUM $end
+$var wire 1 " C_out $end
+$var reg 1 # KEY0 $end
+$var reg 1 $ KEY1 $end
+$scope module uut $end
+$var wire 1 # A $end
+$var wire 1 $ B $end
+$var wire 1 " C_out $end
+$var wire 1 ! SUM $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+1$
+0#
+0"
+1!
+$end
+#100
+0$
+1#
+#200
+1$
+0#
+#300
+0!
+1"
+1#
+#400
