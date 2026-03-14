@@ -1,0 +1,89 @@
+$date
+	Thu Mar 12 12:19:57 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	100ps
+$end
+$scope module tb_decoder $end
+$var wire 4 ! y [3:0] $end
+$var reg 2 " a [1:0] $end
+$var reg 1 # clk $end
+$var reg 32 $ errors [31:0] $end
+$var reg 1 % reset $end
+$var reg 32 & vectornum [31:0] $end
+$var reg 4 ' yexpected [3:0] $end
+$scope module decoder_inst $end
+$var wire 2 ( dannble [1:0] $end
+$var reg 4 ) pezultat [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+bx )
+bx (
+bx '
+b0 &
+1%
+b0 $
+1#
+bx "
+bx !
+$end
+#50
+0#
+#100
+1#
+#110
+b1 !
+b1 )
+b0 "
+b0 (
+b1 '
+#150
+0#
+#200
+1#
+#250
+0#
+#270
+0%
+#300
+1#
+#350
+b1 &
+0#
+#400
+1#
+#410
+b10 !
+b10 )
+b1 "
+b1 (
+b10 '
+#450
+b10 &
+0#
+#500
+1#
+#510
+b100 !
+b100 )
+b10 "
+b10 (
+b100 '
+#550
+b11 &
+0#
+#600
+1#
+#610
+b1000 !
+b1000 )
+b11 "
+b11 (
+b1000 '
+#650
