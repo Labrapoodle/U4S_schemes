@@ -1,7 +1,8 @@
 module alu(
     input logic [3:0] operandA, operandB,
     input logic [2:0] funcsel,
-    output logic [3:0] result
+    output logic [3:0] result,
+    output logic ifZero
 );
 
 logic [3:0] maybeinvertedB;
@@ -21,11 +22,14 @@ assign slt_result = sum[3];
 logic [1:0] slice;
 assign slice = funcsel[1:0]; 
 
-always_comb
+always_comb begin
     case (slice)
     2'b00: result = operandA & maybeinvertedB;
     2'b01: result = operandA | maybeinvertedB;
     2'b10: result = sum ;
     2'b11: result = (slt_bit) ? {3'b000, slt_result} : 4'bxxxx;
     endcase
+
+    ifZero = (result === 4'b0000) ? 1'b1 : 1'b0; 
+end
 endmodule
