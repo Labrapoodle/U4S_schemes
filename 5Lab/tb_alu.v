@@ -3,14 +3,14 @@
 
     logic clk,reset;
 
-    logic ifZero, ifZero_expected;
+    logic ifZero, ifZero_expected, ifNegative;
     logic [2:0] control;
     logic  [3:0] A, B, y, yexpected;
 
     logic [8:0] vectornum, errors;
     logic [14:0] testvectors [8:0];
 
-    alu alu_inst(.operandA(A) , .operandB(B), .funcsel(control), .result(y), .ifZero(ifZero));
+    alu alu_inst(.operandA(A) , .operandB(B), .funcsel(control), .result(y), .ifZero(ifZero), .ifNegative(ifNegative));
     
     always begin
         clk=1; #5; clk=0; #5;
@@ -50,6 +50,35 @@
                 $display(" (for zero) outputs = %b (%b expected)", ifZero,
                 ifZero_expected);
                 errors = errors+1;
+            end 
+
+            if (y === 4'bxxxx)
+            begin
+                if(ifNegative !== 1'bx)
+                begin
+                    $display("Error: neg-port not displayed correctly");
+                    $display("A = %b, B = %b, control = %b, y = %b, neg-port = %b",
+                    A, B, control, y, ifNegative);
+                    errors = errors +1;
+                end
+            end else if($signed(y) < 0)
+            begin
+                if(ifNegative !== 1'b1)
+                begin
+                    $display("Error: neg-port not displayed correctly");
+                    $display("A = %b, B = %b, control = %b, y = %b, neg-port = %b",
+                    A, B, control, y, ifNegative);
+                    errors = errors +1;
+                end
+            end else 
+            begin
+                if(ifNegative !== 1'b0)
+                begin
+                    $display("Error: neg-port not displayed correctly");
+                    $display("A = %b, B = %b, control = %b, y = %b, neg-port = %b",
+                    A, B, control, y, ifNegative);
+                    errors = errors + 1;
+                end
             end
 
             vectornum = vectornum+1;

@@ -2,7 +2,8 @@ module alu(
     input logic [3:0] operandA, operandB,
     input logic [2:0] funcsel,
     output logic [3:0] result,
-    output logic ifZero
+    output logic ifZero,
+    output logic ifNegative
 );
 
 logic [3:0] maybeinvertedB;
@@ -30,6 +31,16 @@ always_comb begin
     2'b11: result = (slt_bit) ? {3'b000, slt_result} : 4'bxxxx;
     endcase
 
-    ifZero = (result === 4'b0000) ? 1'b1 : 1'b0; 
+    ifZero = (result === 4'b0000) ? 1'b1 : 1'b0;
+
+    if (result === 4'bxxxx)
+    begin
+        ifNegative =  1'bx;
+    end else
+    begin
+        ifNegative = (result >> 3) & 1'b1;
+    end
+
+     
 end
 endmodule
