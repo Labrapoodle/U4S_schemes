@@ -1,0 +1,76 @@
+$date
+	Sat Mar 14 20:05:59 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	100ps
+$end
+$scope module tb_mux_8_2 $end
+$var wire 8 ! y [7:0] $end
+$var reg 1 " clk $end
+$var reg 5 # errors [4:0] $end
+$var reg 8 $ in_0 [7:0] $end
+$var reg 8 % in_1 [7:0] $end
+$var reg 1 & reset $end
+$var reg 1 ' selector $end
+$var reg 5 ( vectornum [4:0] $end
+$var reg 8 ) yexpected [7:0] $end
+$scope module mux_inst $end
+$var wire 8 * IN_0 [7:0] $end
+$var wire 8 + IN_1 [7:0] $end
+$var wire 1 ' sel $end
+$var reg 8 , OUT [7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 ,
+bx +
+bx *
+bx )
+b0 (
+x'
+1&
+bx %
+bx $
+b0 #
+1"
+b0 !
+$end
+#50
+0"
+#100
+1"
+#110
+b11001100 !
+b11001100 ,
+b10101010 %
+b10101010 +
+b11001100 $
+b11001100 *
+0'
+b11001100 )
+#150
+0"
+#200
+1"
+#250
+0"
+#270
+0&
+#300
+1"
+#350
+b1 (
+0"
+#400
+1"
+#410
+b10101010 !
+b10101010 ,
+1'
+b10101010 )
+#450
