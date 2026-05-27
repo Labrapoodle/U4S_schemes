@@ -1,0 +1,152 @@
+$date
+	Wed May 27 13:01:25 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	100ps
+$end
+$scope module tb_counter_v3 $end
+$var wire 4 ! q [3:0] $end
+$var wire 1 " ol $end
+$var reg 1 # button $end
+$var reg 1 $ clk $end
+$var reg 4 % data_load [3:0] $end
+$var reg 5 & errors [4:0] $end
+$var reg 1 ' load $end
+$var reg 1 ( reset $end
+$var reg 5 ) vectornum [4:0] $end
+$scope module counter_inst $end
+$var wire 1 # button $end
+$var wire 1 $ clk $end
+$var wire 4 * data_load [3:0] $end
+$var wire 1 ' load $end
+$var wire 1 ( reset $end
+$var wire 1 + out $end
+$var wire 1 " ol $end
+$var reg 4 , q [3:0] $end
+$scope module nan_tklng $end
+$var wire 1 # button $end
+$var wire 1 $ clk $end
+$var wire 1 ( reset $end
+$var wire 1 - c $end
+$var reg 1 + out $end
+$var reg 20 . q [19:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 .
+0-
+b0 ,
+0+
+b0 *
+b0 )
+1(
+0'
+b0 &
+b0 %
+1$
+0#
+0"
+b0 !
+$end
+#50
+0$
+#100
+1$
+#150
+0$
+#200
+1$
+#250
+0$
+#270
+0(
+#300
+b1 .
+0+
+1$
+#310
+b1 )
+b1 &
+#350
+b1 !
+b1 ,
+1+
+1#
+0$
+#400
+b10 .
+0+
+1$
+#410
+b10 )
+b10 &
+#450
+b10 !
+b10 ,
+1+
+0$
+#500
+b11 .
+0+
+1$
+#510
+b11 )
+b11 &
+#550
+b1110 !
+b1110 ,
+1+
+b1110 %
+b1110 *
+1'
+0$
+#600
+b100 .
+0+
+1$
+#610
+b100 )
+#650
+1"
+b1111 !
+b1111 ,
+1+
+b0 %
+b0 *
+0'
+0$
+#700
+b101 .
+0+
+1$
+#710
+b101 )
+#750
+0"
+b0 !
+b0 ,
+1+
+0$
+#800
+b110 .
+0+
+1$
+#810
+b110 )
+#850
+bx %
+bx *
+x'
+x#
+0$
+#900
+b111 .
+0+
+1$
+#910
